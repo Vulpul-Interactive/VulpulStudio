@@ -1,5 +1,5 @@
 # VulpulStudio
-A modular 2D and 3D game development environment using **[VulpulEngine](https://github.com/ShockFox05/VulpulEngine)** (currently in EARLY development).
+A modular 2D and 3D game development environment using **[VulpulEngine](https://github.com/Vulpul-Interactive/VulpulEngine)** (currently in EARLY development).
 > [!NOTE]  
 > This repository is in its initial set-up phase. Core editor systems and engine are actively being built.
 
@@ -17,7 +17,7 @@ A modular 2D and 3D game development environment using **[VulpulEngine](https://
 
 ### Compile from Source
 ```bash
-git clone https://github.com/ShockFox05/VulpulStudio.git
+git clone https://github.com/Vulpul-Interactive/VulpulStudio.git
 cd VulpulStudio
 cmake -B build
 cmake --build build
@@ -25,5 +25,5 @@ cmake --build build
 
 ---
 
-[VulpulStudio](https://github.com/ShockFox05/VulpulStudio) © 2026 by [ShockFox05](https://github.com/ShockFox05) is licensed under the [Apache License 2.0](LICENSE).  
+[VulpulStudio](https://github.com/Vulpul-Interactive/VulpulStudio) © 2026 by [ShockFox05](https://github.com/ShockFox05) is licensed under the [Apache License 2.0](LICENSE).  
 [![GitHub License](https://img.shields.io/badge/License-Apache_2.0-D22128?style=for-the-badge&logo=apache&logoColor=white&labelColor=orange)](LICENSE)
